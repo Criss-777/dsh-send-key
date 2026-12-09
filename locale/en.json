@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Send with Ctrl+Enter",
+    "description": "Enter inserts a line break, Ctrl+Enter sends, and Shift+Enter uses the complementary Queue/Steer delivery.",
+    "detail": "docs/DETAIL.en.md"
+  }
+}

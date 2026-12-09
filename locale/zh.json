@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "发送键：Ctrl+Enter",
+    "description": "Enter 换行、Ctrl+Enter 发送、Shift+Enter 使用互补的 Queue/Steer 投递。",
+    "detail": "docs/DETAIL.md"
+  }
+}

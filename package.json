@@ -1,0 +1,62 @@
+{
+  "name": "dsh-send-key",
+  "version": "1.0.0",
+  "description": "Enter inserts a line break, Ctrl/Cmd+Enter sends, Shift+Enter uses the complementary Queue/Steer delivery.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Criss-777",
+  "homepage": "https://github.com/Criss-777/dsh-send-key#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Criss-777/dsh-send-key.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Criss-777/dsh-send-key/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-web",
+    "composer",
+    "keyboard",
+    "keymap",
+    "enter",
+    "newline",
+    "回车",
+    "换行"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "assets"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}
